@@ -1,0 +1,1548 @@
+{
+  "dataset": "FeePilot 2026 US & Global Marketplace, Payment & Creator Fee Dataset",
+  "license": "CC-BY-4.0 (attribution link appreciated)",
+  "sourceUrl": "https://026114.xyz/2026-fee-matrix/",
+  "verifiedDate": "November 2026",
+  "generatedAt": "2026-11-29",
+  "platformCount": 30,
+  "benchmarkPricesUsd": [
+    25,
+    50,
+    100,
+    250,
+    500,
+    1000
+  ],
+  "platforms": [
+    {
+      "id": "etsy",
+      "name": "Etsy",
+      "category": "ecommerce",
+      "categoryLabel": "E-commerce Marketplaces",
+      "headlineRate": "6.5% + 3% + $0.45",
+      "formulaSummary": "Total Etsy Fees = ($0.20 × units) + 6.5% × (Item + Shipping) + Processing(Item + Shipping + Tax) + Offsite Ads (0%, 12%, or 15% of Item + Shipping, capped at $100).",
+      "calculatorUrl": "https://026114.xyz/calculators/etsy-fee-calculator/",
+      "officialSourceLabel": "Etsy Fees & Payments Policy",
+      "officialSourceUrl": "https://www.etsy.com/legal/fees/",
+      "verifiedDate": "November 2026",
+      "watchOutFor": "Etsy charges its 6.5% transaction fee on buyer-paid shipping and gift wrap too, not just the item price.",
+      "benchmarksUsd": {
+        "25": {
+          "totalFees": 2.83,
+          "effectiveFeePct": 11.32,
+          "netKeep": 22.17,
+          "reversePriceToNetAmount": 28.12
+        },
+        "50": {
+          "totalFees": 5.2,
+          "effectiveFeePct": 10.4,
+          "netKeep": 44.8,
+          "reversePriceToNetAmount": 55.74
+        },
+        "100": {
+          "totalFees": 9.95,
+          "effectiveFeePct": 9.95,
+          "netKeep": 90.05,
+          "reversePriceToNetAmount": 110.99
+        },
+        "250": {
+          "totalFees": 24.2,
+          "effectiveFeePct": 9.68,
+          "netKeep": 225.8,
+          "reversePriceToNetAmount": 276.74
+        },
+        "500": {
+          "totalFees": 47.95,
+          "effectiveFeePct": 9.59,
+          "netKeep": 452.05,
+          "reversePriceToNetAmount": 552.98
+        },
+        "1000": {
+          "totalFees": 95.45,
+          "effectiveFeePct": 9.55,
+          "netKeep": 904.55,
+          "reversePriceToNetAmount": 1105.46
+        }
+      }
+    },
+    {
+      "id": "tiktok-shop",
+      "name": "TikTok Shop",
+      "category": "ecommerce",
+      "categoryLabel": "E-commerce Marketplaces",
+      "headlineRate": "6% referral + affiliates",
+      "formulaSummary": "Total TikTok Shop Fees = Referral Rate (6% or 5%) × (Price − Seller Discount + Buyer Shipping) + Affiliate % × (Price − Seller Discount).",
+      "calculatorUrl": "https://026114.xyz/calculators/tiktok-shop-fee-calculator/",
+      "officialSourceLabel": "TikTok Shop Academy — US Referral Fees",
+      "officialSourceUrl": "https://seller-us.tiktok.com/university/essay?knowledge_id=6837882330990337",
+      "verifiedDate": "November 2026",
+      "watchOutFor": "Affiliate commission applies to the full order subtotal before your own COGS or FBT fulfillment.",
+      "benchmarksUsd": {
+        "25": {
+          "totalFees": 5.25,
+          "effectiveFeePct": 21,
+          "netKeep": 19.75,
+          "reversePriceToNetAmount": 31.65
+        },
+        "50": {
+          "totalFees": 10.5,
+          "effectiveFeePct": 21,
+          "netKeep": 39.5,
+          "reversePriceToNetAmount": 63.29
+        },
+        "100": {
+          "totalFees": 21,
+          "effectiveFeePct": 21,
+          "netKeep": 79,
+          "reversePriceToNetAmount": 126.58
+        },
+        "250": {
+          "totalFees": 52.5,
+          "effectiveFeePct": 21,
+          "netKeep": 197.5,
+          "reversePriceToNetAmount": 316.46
+        },
+        "500": {
+          "totalFees": 105,
+          "effectiveFeePct": 21,
+          "netKeep": 395,
+          "reversePriceToNetAmount": 632.9
+        },
+        "1000": {
+          "totalFees": 210,
+          "effectiveFeePct": 21,
+          "netKeep": 790,
+          "reversePriceToNetAmount": 1265.82
+        }
+      }
+    },
+    {
+      "id": "ebay",
+      "name": "eBay",
+      "category": "resale",
+      "categoryLabel": "Resale & Live Commerce",
+      "headlineRate": "13.6% + $0.40",
+      "formulaSummary": "Total eBay Fees = Category FVF% × Buyer Total (Item + Shipping + Tax, tiered above $7,500) × (0.90 if Top Rated Plus) + ($0.30 or $0.40) + Promoted Ad% × Buyer Total.",
+      "calculatorUrl": "https://026114.xyz/calculators/ebay-fee-calculator/",
+      "officialSourceLabel": "eBay US Selling Fees Schedule",
+      "officialSourceUrl": "https://www.ebay.com/help/selling/fees-credits-invoices/selling-fees?id=4822",
+      "verifiedDate": "November 2026",
+      "watchOutFor": "Promoted Listings Standard charges your ad rate on the total buyer payment (including tax and shipping), not just the listing price.",
+      "benchmarksUsd": {
+        "25": {
+          "totalFees": 3.8,
+          "effectiveFeePct": 15.2,
+          "netKeep": 21.2,
+          "reversePriceToNetAmount": 29.4
+        },
+        "50": {
+          "totalFees": 7.2,
+          "effectiveFeePct": 14.4,
+          "netKeep": 42.8,
+          "reversePriceToNetAmount": 58.33
+        },
+        "100": {
+          "totalFees": 14,
+          "effectiveFeePct": 14,
+          "netKeep": 86,
+          "reversePriceToNetAmount": 116.2
+        },
+        "250": {
+          "totalFees": 34.4,
+          "effectiveFeePct": 13.76,
+          "netKeep": 215.6,
+          "reversePriceToNetAmount": 289.81
+        },
+        "500": {
+          "totalFees": 68.4,
+          "effectiveFeePct": 13.68,
+          "netKeep": 431.6,
+          "reversePriceToNetAmount": 579.17
+        },
+        "1000": {
+          "totalFees": 136.4,
+          "effectiveFeePct": 13.64,
+          "netKeep": 863.6,
+          "reversePriceToNetAmount": 1157.87
+        }
+      }
+    },
+    {
+      "id": "amazon-fba",
+      "name": "Amazon FBA",
+      "category": "ecommerce",
+      "categoryLabel": "E-commerce Marketplaces",
+      "headlineRate": "15% referral + FBA pick/pack",
+      "formulaSummary": "Total Amazon FBA Fees = max($0.30, Referral% × Price) + FBA Fulfillment Tier (−$0.77 if <$10) + Storage/Inbound + PPC Spend.",
+      "calculatorUrl": "https://026114.xyz/calculators/amazon-fba-fee-calculator/",
+      "officialSourceLabel": "Amazon US Selling & FBA Fee Schedule",
+      "officialSourceUrl": "https://sell.amazon.com/pricing",
+      "verifiedDate": "November 2026",
+      "watchOutFor": "Q4 peak storage (Oct 15–Jan 14), inbound placement fees, and 10%–15% TACoS PPC spend are separate from the basic FBA fee estimate.",
+      "benchmarksUsd": {
+        "25": {
+          "totalFees": 10.6,
+          "effectiveFeePct": 42.4,
+          "netKeep": 14.4,
+          "reversePriceToNetAmount": 39.52
+        },
+        "50": {
+          "totalFees": 17.35,
+          "effectiveFeePct": 34.7,
+          "netKeep": 32.65,
+          "reversePriceToNetAmount": 73.76
+        },
+        "100": {
+          "totalFees": 30.85,
+          "effectiveFeePct": 30.85,
+          "netKeep": 69.15,
+          "reversePriceToNetAmount": 142.26
+        },
+        "250": {
+          "totalFees": 71.35,
+          "effectiveFeePct": 28.54,
+          "netKeep": 178.65,
+          "reversePriceToNetAmount": 347.74
+        },
+        "500": {
+          "totalFees": 138.85,
+          "effectiveFeePct": 27.77,
+          "netKeep": 361.15,
+          "reversePriceToNetAmount": 690.2
+        },
+        "1000": {
+          "totalFees": 273.85,
+          "effectiveFeePct": 27.39,
+          "netKeep": 726.15,
+          "reversePriceToNetAmount": 1375.14
+        }
+      }
+    },
+    {
+      "id": "shopify",
+      "name": "Shopify",
+      "category": "ecommerce",
+      "categoryLabel": "E-commerce Marketplaces",
+      "headlineRate": "2.9% + $0.30 (Basic)",
+      "formulaSummary": "Total Shopify Cost/Order = Plan Card Rate × Buyer Total + $0.30 + (Monthly Plan ÷ Monthly Orders) + optional 3rd-Party Gateway Penalty.",
+      "calculatorUrl": "https://026114.xyz/calculators/shopify-fee-calculator/",
+      "officialSourceLabel": "Shopify Plans & Shopify Payments Rates",
+      "officialSourceUrl": "https://www.shopify.com/pricing",
+      "verifiedDate": "November 2026",
+      "watchOutFor": "Using a third-party gateway like PayPal alongside Shopify still triggers an extra 0.6%–2% third-party transaction fee unless Shopify Payments is active.",
+      "benchmarksUsd": {
+        "25": {
+          "totalFees": 1.42,
+          "effectiveFeePct": 5.68,
+          "netKeep": 23.58,
+          "reversePriceToNetAmount": 26.46
+        },
+        "50": {
+          "totalFees": 2.14,
+          "effectiveFeePct": 4.28,
+          "netKeep": 47.86,
+          "reversePriceToNetAmount": 52.2
+        },
+        "100": {
+          "totalFees": 3.59,
+          "effectiveFeePct": 3.59,
+          "netKeep": 96.41,
+          "reversePriceToNetAmount": 103.7
+        },
+        "250": {
+          "totalFees": 7.94,
+          "effectiveFeePct": 3.18,
+          "netKeep": 242.06,
+          "reversePriceToNetAmount": 258.18
+        },
+        "500": {
+          "totalFees": 15.19,
+          "effectiveFeePct": 3.04,
+          "netKeep": 484.81,
+          "reversePriceToNetAmount": 515.64
+        },
+        "1000": {
+          "totalFees": 29.69,
+          "effectiveFeePct": 2.97,
+          "netKeep": 970.31,
+          "reversePriceToNetAmount": 1030.58
+        }
+      }
+    },
+    {
+      "id": "poshmark",
+      "name": "Poshmark",
+      "category": "resale",
+      "categoryLabel": "Resale & Live Commerce",
+      "headlineRate": "$2.95 (<$15) or 20%",
+      "formulaSummary": "Poshmark Fee = $2.95 (if Sale Price < $15) OR 20% × Sale Price (if Sale Price ≥ $15) + any Seller Shipping Discount.",
+      "calculatorUrl": "https://026114.xyz/calculators/poshmark-fee-calculator/",
+      "officialSourceLabel": "Poshmark Seller Fee Policy",
+      "officialSourceUrl": "https://support.poshmark.com/s/article/What-are-the-fees-for-selling-on-Poshmark",
+      "verifiedDate": "November 2026",
+      "watchOutFor": "Any shipping discount you attach to an Offer to Likers is deducted dollar-for-dollar from your payout.",
+      "benchmarksUsd": {
+        "25": {
+          "totalFees": 5,
+          "effectiveFeePct": 20,
+          "netKeep": 20,
+          "reversePriceToNetAmount": 31.25
+        },
+        "50": {
+          "totalFees": 10,
+          "effectiveFeePct": 20,
+          "netKeep": 40,
+          "reversePriceToNetAmount": 62.5
+        },
+        "100": {
+          "totalFees": 20,
+          "effectiveFeePct": 20,
+          "netKeep": 80,
+          "reversePriceToNetAmount": 125
+        },
+        "250": {
+          "totalFees": 50,
+          "effectiveFeePct": 20,
+          "netKeep": 200,
+          "reversePriceToNetAmount": 312.5
+        },
+        "500": {
+          "totalFees": 100,
+          "effectiveFeePct": 20,
+          "netKeep": 400,
+          "reversePriceToNetAmount": 625
+        },
+        "1000": {
+          "totalFees": 200,
+          "effectiveFeePct": 20,
+          "netKeep": 800,
+          "reversePriceToNetAmount": 1250
+        }
+      }
+    },
+    {
+      "id": "mercari",
+      "name": "Mercari",
+      "category": "resale",
+      "categoryLabel": "Resale & Live Commerce",
+      "headlineRate": "10% flat (no processing fee)",
+      "formulaSummary": "Total Mercari Fees = 10% × (Item Price + Buyer-Paid Shipping) + optional $3.00 Instant Pay fee.",
+      "calculatorUrl": "https://026114.xyz/calculators/mercari-fee-calculator/",
+      "officialSourceLabel": "Mercari Selling & Payout Fees",
+      "officialSourceUrl": "https://www.mercari.com/us/help_center/article/169/",
+      "verifiedDate": "November 2026",
+      "watchOutFor": "Skip Instant Pay ($3 fee) unless you urgently need cash — free standard ACH keeps your margin intact.",
+      "benchmarksUsd": {
+        "25": {
+          "totalFees": 2.5,
+          "effectiveFeePct": 10,
+          "netKeep": 22.5,
+          "reversePriceToNetAmount": 27.78
+        },
+        "50": {
+          "totalFees": 5,
+          "effectiveFeePct": 10,
+          "netKeep": 45,
+          "reversePriceToNetAmount": 55.56
+        },
+        "100": {
+          "totalFees": 10,
+          "effectiveFeePct": 10,
+          "netKeep": 90,
+          "reversePriceToNetAmount": 111.11
+        },
+        "250": {
+          "totalFees": 25,
+          "effectiveFeePct": 10,
+          "netKeep": 225,
+          "reversePriceToNetAmount": 277.78
+        },
+        "500": {
+          "totalFees": 50,
+          "effectiveFeePct": 10,
+          "netKeep": 450,
+          "reversePriceToNetAmount": 555.56
+        },
+        "1000": {
+          "totalFees": 100,
+          "effectiveFeePct": 10,
+          "netKeep": 900,
+          "reversePriceToNetAmount": 1111.11
+        }
+      }
+    },
+    {
+      "id": "depop",
+      "name": "Depop",
+      "category": "resale",
+      "categoryLabel": "Resale & Live Commerce",
+      "headlineRate": "0% US/UK + 3.3% + $0.45",
+      "formulaSummary": "Total Depop Fees (US) = $0 commission + 3.3% × Buyer Total + $0.45 + optional 12% × Item Price if Boosted.",
+      "calculatorUrl": "https://026114.xyz/calculators/depop-fee-calculator/",
+      "officialSourceLabel": "Depop Selling & Payment Fees",
+      "officialSourceUrl": "https://depophelp.zendesk.com/hc/en-gb/articles/360001791127-Selling-fees",
+      "verifiedDate": "November 2026",
+      "watchOutFor": "Boosted Listings adds a 12% fee on attributed sales — check your margins before boosting sub-$25 tops.",
+      "benchmarksUsd": {
+        "25": {
+          "totalFees": 1.28,
+          "effectiveFeePct": 5.12,
+          "netKeep": 23.72,
+          "reversePriceToNetAmount": 26.32
+        },
+        "50": {
+          "totalFees": 2.1,
+          "effectiveFeePct": 4.2,
+          "netKeep": 47.9,
+          "reversePriceToNetAmount": 52.17
+        },
+        "100": {
+          "totalFees": 3.75,
+          "effectiveFeePct": 3.75,
+          "netKeep": 96.25,
+          "reversePriceToNetAmount": 103.88
+        },
+        "250": {
+          "totalFees": 8.7,
+          "effectiveFeePct": 3.48,
+          "netKeep": 241.3,
+          "reversePriceToNetAmount": 259
+        },
+        "500": {
+          "totalFees": 16.95,
+          "effectiveFeePct": 3.39,
+          "netKeep": 483.05,
+          "reversePriceToNetAmount": 517.53
+        },
+        "1000": {
+          "totalFees": 33.45,
+          "effectiveFeePct": 3.35,
+          "netKeep": 966.55,
+          "reversePriceToNetAmount": 1034.59
+        }
+      }
+    },
+    {
+      "id": "whatnot",
+      "name": "Whatnot",
+      "category": "resale",
+      "categoryLabel": "Resale & Live Commerce",
+      "headlineRate": "8% (or 4% Coins) + 2.9% + $0.30",
+      "formulaSummary": "Total Whatnot Fees = Commission% × Item Price + 2.9% × Buyer Total + $0.30.",
+      "calculatorUrl": "https://026114.xyz/calculators/whatnot-fee-calculator/",
+      "officialSourceLabel": "Whatnot Seller Fees & Payouts",
+      "officialSourceUrl": "https://help.whatnot.com/hc/en-us/articles/4407962164621-Whatnot-Seller-Fees",
+      "verifiedDate": "November 2026",
+      "watchOutFor": "The 2.9% + $0.30 processing fee applies to buyer shipping and tax as well, which matters a lot on cheap single-item orders.",
+      "benchmarksUsd": {
+        "25": {
+          "totalFees": 3.03,
+          "effectiveFeePct": 12.12,
+          "netKeep": 21.97,
+          "reversePriceToNetAmount": 28.39
+        },
+        "50": {
+          "totalFees": 5.75,
+          "effectiveFeePct": 11.5,
+          "netKeep": 44.25,
+          "reversePriceToNetAmount": 56.46
+        },
+        "100": {
+          "totalFees": 11.2,
+          "effectiveFeePct": 11.2,
+          "netKeep": 88.8,
+          "reversePriceToNetAmount": 112.56
+        },
+        "250": {
+          "totalFees": 27.55,
+          "effectiveFeePct": 11.02,
+          "netKeep": 222.45,
+          "reversePriceToNetAmount": 280.92
+        },
+        "500": {
+          "totalFees": 54.8,
+          "effectiveFeePct": 10.96,
+          "netKeep": 445.2,
+          "reversePriceToNetAmount": 561.5
+        },
+        "1000": {
+          "totalFees": 109.3,
+          "effectiveFeePct": 10.93,
+          "netKeep": 890.7,
+          "reversePriceToNetAmount": 1122.67
+        }
+      }
+    },
+    {
+      "id": "stockx",
+      "name": "StockX",
+      "category": "resale",
+      "categoryLabel": "Resale & Live Commerce",
+      "headlineRate": "7%–9% + 3% processing ($5 min)",
+      "formulaSummary": "Total StockX Fees = max($5.00, Seller Level% × Sale Price) + 3.0% × Sale Price.",
+      "calculatorUrl": "https://026114.xyz/calculators/stockx-fee-calculator/",
+      "officialSourceLabel": "StockX Seller Levels & Fees",
+      "officialSourceUrl": "https://stockx.com/help/articles/What-are-StockXs-fees-for-sellers",
+      "verifiedDate": "November 2026",
+      "watchOutFor": "If a pair fails authentication or ships late, StockX can assess a penalty fee and return shipping charge.",
+      "benchmarksUsd": {
+        "25": {
+          "totalFees": 5.75,
+          "effectiveFeePct": 23,
+          "netKeep": 19.25,
+          "reversePriceToNetAmount": 30.93
+        },
+        "50": {
+          "totalFees": 6.5,
+          "effectiveFeePct": 13,
+          "netKeep": 43.5,
+          "reversePriceToNetAmount": 56.81
+        },
+        "100": {
+          "totalFees": 12,
+          "effectiveFeePct": 12,
+          "netKeep": 88,
+          "reversePriceToNetAmount": 113.64
+        },
+        "250": {
+          "totalFees": 30,
+          "effectiveFeePct": 12,
+          "netKeep": 220,
+          "reversePriceToNetAmount": 284.09
+        },
+        "500": {
+          "totalFees": 60,
+          "effectiveFeePct": 12,
+          "netKeep": 440,
+          "reversePriceToNetAmount": 568.19
+        },
+        "1000": {
+          "totalFees": 120,
+          "effectiveFeePct": 12,
+          "netKeep": 880,
+          "reversePriceToNetAmount": 1136.36
+        }
+      }
+    },
+    {
+      "id": "stripe",
+      "name": "Stripe",
+      "category": "payments",
+      "categoryLabel": "Payment Processors & MoR",
+      "headlineRate": "2.9% + $0.30 (US)",
+      "formulaSummary": "Total Stripe Fee = (2.9% + add-ons) × Charge Amount + $0.30 (+ optional 1.5% Instant Payout, min $0.50).",
+      "calculatorUrl": "https://026114.xyz/calculators/stripe-fee-calculator/",
+      "officialSourceLabel": "Stripe Standard Pricing (US)",
+      "officialSourceUrl": "https://stripe.com/pricing",
+      "verifiedDate": "November 2026",
+      "watchOutFor": "Stripe does not refund processing fees when you issue a customer refund — critical if your category has a 10%+ return rate.",
+      "benchmarksUsd": {
+        "25": {
+          "totalFees": 1.03,
+          "effectiveFeePct": 4.12,
+          "netKeep": 23.97,
+          "reversePriceToNetAmount": 26.06
+        },
+        "50": {
+          "totalFees": 1.75,
+          "effectiveFeePct": 3.5,
+          "netKeep": 48.25,
+          "reversePriceToNetAmount": 51.8
+        },
+        "100": {
+          "totalFees": 3.2,
+          "effectiveFeePct": 3.2,
+          "netKeep": 96.8,
+          "reversePriceToNetAmount": 103.3
+        },
+        "250": {
+          "totalFees": 7.55,
+          "effectiveFeePct": 3.02,
+          "netKeep": 242.45,
+          "reversePriceToNetAmount": 257.78
+        },
+        "500": {
+          "totalFees": 14.8,
+          "effectiveFeePct": 2.96,
+          "netKeep": 485.2,
+          "reversePriceToNetAmount": 515.24
+        },
+        "1000": {
+          "totalFees": 29.3,
+          "effectiveFeePct": 2.93,
+          "netKeep": 970.7,
+          "reversePriceToNetAmount": 1030.17
+        }
+      }
+    },
+    {
+      "id": "paypal",
+      "name": "PayPal Business",
+      "category": "payments",
+      "categoryLabel": "Payment Processors & MoR",
+      "headlineRate": "3.49% + $0.49 (US)",
+      "formulaSummary": "Total PayPal Fee = (Method % + 1.5% if cross-border) × Payment Amount + Fixed Fee ($0.49).",
+      "calculatorUrl": "https://026114.xyz/calculators/paypal-fee-calculator/",
+      "officialSourceLabel": "PayPal US Merchant Fees",
+      "officialSourceUrl": "https://www.paypal.com/us/business/paypal-business-fees",
+      "verifiedDate": "November 2026",
+      "watchOutFor": "Cross-border payments add +1.5% plus a ~3%–4% currency conversion spread when settled into USD.",
+      "benchmarksUsd": {
+        "25": {
+          "totalFees": 1.36,
+          "effectiveFeePct": 5.44,
+          "netKeep": 23.64,
+          "reversePriceToNetAmount": 26.41
+        },
+        "50": {
+          "totalFees": 2.24,
+          "effectiveFeePct": 4.48,
+          "netKeep": 47.76,
+          "reversePriceToNetAmount": 52.32
+        },
+        "100": {
+          "totalFees": 3.98,
+          "effectiveFeePct": 3.98,
+          "netKeep": 96.02,
+          "reversePriceToNetAmount": 104.12
+        },
+        "250": {
+          "totalFees": 9.22,
+          "effectiveFeePct": 3.69,
+          "netKeep": 240.78,
+          "reversePriceToNetAmount": 259.55
+        },
+        "500": {
+          "totalFees": 17.94,
+          "effectiveFeePct": 3.59,
+          "netKeep": 482.06,
+          "reversePriceToNetAmount": 518.59
+        },
+        "1000": {
+          "totalFees": 35.39,
+          "effectiveFeePct": 3.54,
+          "netKeep": 964.61,
+          "reversePriceToNetAmount": 1036.67
+        }
+      }
+    },
+    {
+      "id": "square",
+      "name": "Square",
+      "category": "payments",
+      "categoryLabel": "Payment Processors & MoR",
+      "headlineRate": "2.6% + $0.15 (POS) / 3.3% + $0.30 (Online)",
+      "formulaSummary": "Total Square Fee = Channel Rate % × Amount + Fixed Fee ($0.15 or $0.30) + optional 1.95% Instant Transfer.",
+      "calculatorUrl": "https://026114.xyz/calculators/square-fee-calculator/",
+      "officialSourceLabel": "Square Processing Fees",
+      "officialSourceUrl": "https://squareup.com/us/en/payments/our-fees",
+      "verifiedDate": "November 2026",
+      "watchOutFor": "Manually keyed-in cards cost almost a full percentage point more than tap/chip transactions.",
+      "benchmarksUsd": {
+        "25": {
+          "totalFees": 0.8,
+          "effectiveFeePct": 3.2,
+          "netKeep": 24.2,
+          "reversePriceToNetAmount": 25.82
+        },
+        "50": {
+          "totalFees": 1.45,
+          "effectiveFeePct": 2.9,
+          "netKeep": 48.55,
+          "reversePriceToNetAmount": 51.49
+        },
+        "100": {
+          "totalFees": 2.75,
+          "effectiveFeePct": 2.75,
+          "netKeep": 97.25,
+          "reversePriceToNetAmount": 102.82
+        },
+        "250": {
+          "totalFees": 6.65,
+          "effectiveFeePct": 2.66,
+          "netKeep": 243.35,
+          "reversePriceToNetAmount": 256.83
+        },
+        "500": {
+          "totalFees": 13.15,
+          "effectiveFeePct": 2.63,
+          "netKeep": 486.85,
+          "reversePriceToNetAmount": 513.5
+        },
+        "1000": {
+          "totalFees": 26.15,
+          "effectiveFeePct": 2.62,
+          "netKeep": 973.85,
+          "reversePriceToNetAmount": 1026.85
+        }
+      }
+    },
+    {
+      "id": "upwork",
+      "name": "Upwork",
+      "category": "freelance-creator",
+      "categoryLabel": "Freelance & Creator Economy",
+      "headlineRate": "0%–15% variable + Connects",
+      "formulaSummary": "Total Upwork Cost = (Contract Service Fee % × Contract Value) + (Connects × $0.15) + Withdrawal Fee.",
+      "calculatorUrl": "https://026114.xyz/calculators/upwork-fee-calculator/",
+      "officialSourceLabel": "Upwork Freelancer Service Fees",
+      "officialSourceUrl": "https://support.upwork.com/hc/en-us/articles/211062538-Freelancer-Service-Fees",
+      "verifiedDate": "November 2026",
+      "watchOutFor": "Always verify the exact fee percentage displayed inside the proposal form before locking your hourly or fixed quote.",
+      "benchmarksUsd": {
+        "25": {
+          "totalFees": 6.1,
+          "effectiveFeePct": 24.4,
+          "netKeep": 18.9,
+          "reversePriceToNetAmount": 31.78
+        },
+        "50": {
+          "totalFees": 8.6,
+          "effectiveFeePct": 17.2,
+          "netKeep": 41.4,
+          "reversePriceToNetAmount": 59.56
+        },
+        "100": {
+          "totalFees": 13.6,
+          "effectiveFeePct": 13.6,
+          "netKeep": 86.4,
+          "reversePriceToNetAmount": 115.11
+        },
+        "250": {
+          "totalFees": 28.6,
+          "effectiveFeePct": 11.44,
+          "netKeep": 221.4,
+          "reversePriceToNetAmount": 281.78
+        },
+        "500": {
+          "totalFees": 53.6,
+          "effectiveFeePct": 10.72,
+          "netKeep": 446.4,
+          "reversePriceToNetAmount": 559.56
+        },
+        "1000": {
+          "totalFees": 103.6,
+          "effectiveFeePct": 10.36,
+          "netKeep": 896.4,
+          "reversePriceToNetAmount": 1115.11
+        }
+      }
+    },
+    {
+      "id": "fiverr",
+      "name": "Fiverr",
+      "category": "freelance-creator",
+      "categoryLabel": "Freelance & Creator Economy",
+      "headlineRate": "20% flat commission",
+      "formulaSummary": "Total Fiverr Fee = 20% × Order Value + optional Withdrawal Fee. To net $X, list your gig at $X ÷ 0.80 (multiply by 1.25).",
+      "calculatorUrl": "https://026114.xyz/calculators/fiverr-fee-calculator/",
+      "officialSourceLabel": "Fiverr Payment Terms & Seller Commission",
+      "officialSourceUrl": "https://help.fiverr.com/hc/en-us/articles/360010560118-Fiverr-s-fees",
+      "verifiedDate": "November 2026",
+      "watchOutFor": "Fiverr takes the exact same 20% from buyer tips and custom order add-ons.",
+      "benchmarksUsd": {
+        "25": {
+          "totalFees": 5,
+          "effectiveFeePct": 20,
+          "netKeep": 20,
+          "reversePriceToNetAmount": 31.25
+        },
+        "50": {
+          "totalFees": 10,
+          "effectiveFeePct": 20,
+          "netKeep": 40,
+          "reversePriceToNetAmount": 62.5
+        },
+        "100": {
+          "totalFees": 20,
+          "effectiveFeePct": 20,
+          "netKeep": 80,
+          "reversePriceToNetAmount": 125
+        },
+        "250": {
+          "totalFees": 50,
+          "effectiveFeePct": 20,
+          "netKeep": 200,
+          "reversePriceToNetAmount": 312.5
+        },
+        "500": {
+          "totalFees": 100,
+          "effectiveFeePct": 20,
+          "netKeep": 400,
+          "reversePriceToNetAmount": 625
+        },
+        "1000": {
+          "totalFees": 200,
+          "effectiveFeePct": 20,
+          "netKeep": 800,
+          "reversePriceToNetAmount": 1250
+        }
+      }
+    },
+    {
+      "id": "gumroad",
+      "name": "Gumroad",
+      "category": "freelance-creator",
+      "categoryLabel": "Freelance & Creator Economy",
+      "headlineRate": "10% + $0.50 Direct / 30% Discover",
+      "formulaSummary": "Gumroad Direct Fee = 10% × Price + $0.50 (all-in MoR). Gumroad Discover Fee = 30% × Price.",
+      "calculatorUrl": "https://026114.xyz/calculators/gumroad-fee-calculator/",
+      "officialSourceLabel": "Gumroad Pricing & Discover Fees",
+      "officialSourceUrl": "https://gumroad.com/pricing",
+      "verifiedDate": "November 2026",
+      "watchOutFor": "Sales coming through Gumroad Discover carry a 30% cut — triple the direct-link 10% + $0.50 rate.",
+      "benchmarksUsd": {
+        "25": {
+          "totalFees": 3,
+          "effectiveFeePct": 12,
+          "netKeep": 22,
+          "reversePriceToNetAmount": 28.33
+        },
+        "50": {
+          "totalFees": 5.5,
+          "effectiveFeePct": 11,
+          "netKeep": 44.5,
+          "reversePriceToNetAmount": 56.11
+        },
+        "100": {
+          "totalFees": 10.5,
+          "effectiveFeePct": 10.5,
+          "netKeep": 89.5,
+          "reversePriceToNetAmount": 111.67
+        },
+        "250": {
+          "totalFees": 25.5,
+          "effectiveFeePct": 10.2,
+          "netKeep": 224.5,
+          "reversePriceToNetAmount": 278.33
+        },
+        "500": {
+          "totalFees": 50.5,
+          "effectiveFeePct": 10.1,
+          "netKeep": 449.5,
+          "reversePriceToNetAmount": 556.11
+        },
+        "1000": {
+          "totalFees": 100.5,
+          "effectiveFeePct": 10.05,
+          "netKeep": 899.5,
+          "reversePriceToNetAmount": 1111.67
+        }
+      }
+    },
+    {
+      "id": "paddle",
+      "name": "Paddle",
+      "category": "payments",
+      "categoryLabel": "Payment Processors & MoR",
+      "headlineRate": "5% + $0.50 all-in MoR",
+      "formulaSummary": "Total Paddle Fee = (5.0% × Price + $0.50) × Transactions. Global sales tax / VAT is collected on top from buyers and remitted by Paddle.",
+      "calculatorUrl": "https://026114.xyz/calculators/paddle-fee-calculator/",
+      "officialSourceLabel": "Paddle Merchant of Record Pricing",
+      "officialSourceUrl": "https://www.paddle.com/pricing",
+      "verifiedDate": "November 2026",
+      "watchOutFor": "On micro-priced products under $10, the $0.50 fixed fee pushes Paddle’s effective rate past 10% — bundle or bill annually.",
+      "benchmarksUsd": {
+        "25": {
+          "totalFees": 1.75,
+          "effectiveFeePct": 7,
+          "netKeep": 23.25,
+          "reversePriceToNetAmount": 26.84
+        },
+        "50": {
+          "totalFees": 3,
+          "effectiveFeePct": 6,
+          "netKeep": 47,
+          "reversePriceToNetAmount": 53.16
+        },
+        "100": {
+          "totalFees": 5.5,
+          "effectiveFeePct": 5.5,
+          "netKeep": 94.5,
+          "reversePriceToNetAmount": 105.79
+        },
+        "250": {
+          "totalFees": 13,
+          "effectiveFeePct": 5.2,
+          "netKeep": 237,
+          "reversePriceToNetAmount": 263.68
+        },
+        "500": {
+          "totalFees": 25.5,
+          "effectiveFeePct": 5.1,
+          "netKeep": 474.5,
+          "reversePriceToNetAmount": 526.84
+        },
+        "1000": {
+          "totalFees": 50.5,
+          "effectiveFeePct": 5.05,
+          "netKeep": 949.5,
+          "reversePriceToNetAmount": 1053.16
+        }
+      }
+    },
+    {
+      "id": "substack",
+      "name": "Substack",
+      "category": "freelance-creator",
+      "categoryLabel": "Freelance & Creator Economy",
+      "headlineRate": "10% + 2.9% + 0.7% + $0.30",
+      "formulaSummary": "Total Substack Fee = 10% Substack + (2.9% + 0.7% Stripe Billing) × Price + $0.30 = 13.6% + $0.30 per domestic billing cycle.",
+      "calculatorUrl": "https://026114.xyz/calculators/substack-fee-calculator/",
+      "officialSourceLabel": "Substack Pricing & Stripe Fees",
+      "officialSourceUrl": "https://substack.com/going-paid",
+      "verifiedDate": "November 2026",
+      "watchOutFor": "Monthly $5 plans get hit hardest by the $0.30 per-charge fixed fee twelve times a year instead of once.",
+      "benchmarksUsd": {
+        "25": {
+          "totalFees": 3.71,
+          "effectiveFeePct": 14.84,
+          "netKeep": 21.29,
+          "reversePriceToNetAmount": 29.28
+        },
+        "50": {
+          "totalFees": 7.1,
+          "effectiveFeePct": 14.2,
+          "netKeep": 42.9,
+          "reversePriceToNetAmount": 58.22
+        },
+        "100": {
+          "totalFees": 13.9,
+          "effectiveFeePct": 13.9,
+          "netKeep": 86.1,
+          "reversePriceToNetAmount": 116.09
+        },
+        "250": {
+          "totalFees": 34.3,
+          "effectiveFeePct": 13.72,
+          "netKeep": 215.7,
+          "reversePriceToNetAmount": 289.7
+        },
+        "500": {
+          "totalFees": 68.3,
+          "effectiveFeePct": 13.66,
+          "netKeep": 431.7,
+          "reversePriceToNetAmount": 579.04
+        },
+        "1000": {
+          "totalFees": 136.3,
+          "effectiveFeePct": 13.63,
+          "netKeep": 863.7,
+          "reversePriceToNetAmount": 1157.74
+        }
+      }
+    },
+    {
+      "id": "patreon",
+      "name": "Patreon",
+      "category": "freelance-creator",
+      "categoryLabel": "Freelance & Creator Economy",
+      "headlineRate": "10% + 2.9% + $0.30",
+      "formulaSummary": "Patreon Total Fee = Plan% (10%) × Pledge + Processing (2.9% + $0.30 if >$3, else 5% + $0.10) — or 30% Apple App Store fee on iOS.",
+      "calculatorUrl": "https://026114.xyz/calculators/patreon-fee-calculator/",
+      "officialSourceLabel": "Patreon Pricing & Processing Fees",
+      "officialSourceUrl": "https://www.patreon.com/pricing",
+      "verifiedDate": "November 2026",
+      "watchOutFor": "Pledges of $3 or less trigger the micro-payment processing tier (5% + $0.10), eating over 18% on a $3 tier.",
+      "benchmarksUsd": {
+        "25": {
+          "totalFees": 3.53,
+          "effectiveFeePct": 14.12,
+          "netKeep": 21.47,
+          "reversePriceToNetAmount": 29.04
+        },
+        "50": {
+          "totalFees": 6.75,
+          "effectiveFeePct": 13.5,
+          "netKeep": 43.25,
+          "reversePriceToNetAmount": 57.74
+        },
+        "100": {
+          "totalFees": 13.2,
+          "effectiveFeePct": 13.2,
+          "netKeep": 86.8,
+          "reversePriceToNetAmount": 115.16
+        },
+        "250": {
+          "totalFees": 32.55,
+          "effectiveFeePct": 13.02,
+          "netKeep": 217.45,
+          "reversePriceToNetAmount": 287.37
+        },
+        "500": {
+          "totalFees": 64.8,
+          "effectiveFeePct": 12.96,
+          "netKeep": 435.2,
+          "reversePriceToNetAmount": 574.4
+        },
+        "1000": {
+          "totalFees": 129.3,
+          "effectiveFeePct": 12.93,
+          "netKeep": 870.7,
+          "reversePriceToNetAmount": 1148.44
+        }
+      }
+    },
+    {
+      "id": "walmart",
+      "name": "Walmart Marketplace",
+      "category": "ecommerce",
+      "categoryLabel": "E-commerce Marketplaces",
+      "headlineRate": "6%–15% referral + WFS ($0/mo)",
+      "formulaSummary": "Total Walmart Fees = Referral% × (Price + Buyer Shipping) + WFS Weight Tier + Walmart Connect Ad Spend.",
+      "calculatorUrl": "https://026114.xyz/calculators/walmart-marketplace-fee-calculator/",
+      "officialSourceLabel": "Walmart Marketplace Referral & WFS Fees",
+      "officialSourceUrl": "https://marketplace.walmart.com/pricing/",
+      "verifiedDate": "November 2026",
+      "watchOutFor": "Peak season storage multipliers and oversized dimensional weight tiers apply on WFS just like FBA.",
+      "benchmarksUsd": {
+        "25": {
+          "totalFees": 9.2,
+          "effectiveFeePct": 36.8,
+          "netKeep": 15.8,
+          "reversePriceToNetAmount": 36.95
+        },
+        "50": {
+          "totalFees": 14.95,
+          "effectiveFeePct": 29.9,
+          "netKeep": 35.05,
+          "reversePriceToNetAmount": 69.41
+        },
+        "100": {
+          "totalFees": 26.45,
+          "effectiveFeePct": 26.45,
+          "netKeep": 73.55,
+          "reversePriceToNetAmount": 134.35
+        },
+        "250": {
+          "totalFees": 60.95,
+          "effectiveFeePct": 24.38,
+          "netKeep": 189.05,
+          "reversePriceToNetAmount": 329.15
+        },
+        "500": {
+          "totalFees": 118.45,
+          "effectiveFeePct": 23.69,
+          "netKeep": 381.55,
+          "reversePriceToNetAmount": 653.83
+        },
+        "1000": {
+          "totalFees": 233.45,
+          "effectiveFeePct": 23.35,
+          "netKeep": 766.55,
+          "reversePriceToNetAmount": 1303.18
+        }
+      }
+    },
+    {
+      "id": "grailed",
+      "name": "Grailed",
+      "category": "resale",
+      "categoryLabel": "Resale & Live Commerce",
+      "headlineRate": "6% (<$120) / 9% ($120+) + 3.49% + $0.49",
+      "formulaSummary": "Total Grailed Fee = (6% <$120 [min $1.99] or 9% ≥$120) + (3.49% US or 4.99% Intl) + $0.49.",
+      "calculatorUrl": "https://026114.xyz/calculators/grailed-fee-calculator/",
+      "officialSourceLabel": "Grailed Seller Fees & Shipping",
+      "officialSourceUrl": "https://help.grailed.com/hc/en-us/articles/115002016554-What-are-the-fees-for-selling-on-Grailed",
+      "verifiedDate": "November 2026",
+      "watchOutFor": "International buyers trigger extra cross-border payment processing charges on top of commission.",
+      "benchmarksUsd": {
+        "25": {
+          "totalFees": 3.35,
+          "effectiveFeePct": 13.4,
+          "netKeep": 21.65,
+          "reversePriceToNetAmount": 28.47
+        },
+        "50": {
+          "totalFees": 5.24,
+          "effectiveFeePct": 10.48,
+          "netKeep": 44.76,
+          "reversePriceToNetAmount": 55.79
+        },
+        "100": {
+          "totalFees": 9.98,
+          "effectiveFeePct": 9.98,
+          "netKeep": 90.02,
+          "reversePriceToNetAmount": 111.02
+        },
+        "250": {
+          "totalFees": 31.72,
+          "effectiveFeePct": 12.69,
+          "netKeep": 218.28,
+          "reversePriceToNetAmount": 286.24
+        },
+        "500": {
+          "totalFees": 62.94,
+          "effectiveFeePct": 12.59,
+          "netKeep": 437.06,
+          "reversePriceToNetAmount": 571.92
+        },
+        "1000": {
+          "totalFees": 125.39,
+          "effectiveFeePct": 12.54,
+          "netKeep": 874.61,
+          "reversePriceToNetAmount": 1143.29
+        }
+      }
+    },
+    {
+      "id": "reverb",
+      "name": "Reverb",
+      "category": "resale",
+      "categoryLabel": "Resale & Live Commerce",
+      "headlineRate": "5% ($500 cap) + 3.19% + $0.49",
+      "formulaSummary": "Total Reverb Fee = clamp($0.50, 5% × Total, $500) + (3.19% or 2.99%) × Total + $0.49 + Bump% × Total.",
+      "calculatorUrl": "https://026114.xyz/calculators/reverb-fee-calculator/",
+      "officialSourceLabel": "Reverb Selling & Payments Fees",
+      "officialSourceUrl": "https://help.reverb.com/hc/en-us/articles/212556978-What-are-the-fees-for-selling-on-Reverb",
+      "verifiedDate": "November 2026",
+      "watchOutFor": "Reverb Bump adds 1%–5%+ onto the full sale + shipping total; only turn it on for crowded commodity pedals.",
+      "benchmarksUsd": {
+        "25": {
+          "totalFees": 2.54,
+          "effectiveFeePct": 10.16,
+          "netKeep": 22.46,
+          "reversePriceToNetAmount": 27.77
+        },
+        "50": {
+          "totalFees": 4.59,
+          "effectiveFeePct": 9.18,
+          "netKeep": 45.41,
+          "reversePriceToNetAmount": 54.99
+        },
+        "100": {
+          "totalFees": 8.68,
+          "effectiveFeePct": 8.68,
+          "netKeep": 91.32,
+          "reversePriceToNetAmount": 109.45
+        },
+        "250": {
+          "totalFees": 20.97,
+          "effectiveFeePct": 8.39,
+          "netKeep": 229.03,
+          "reversePriceToNetAmount": 272.83
+        },
+        "500": {
+          "totalFees": 41.44,
+          "effectiveFeePct": 8.29,
+          "netKeep": 458.56,
+          "reversePriceToNetAmount": 545.14
+        },
+        "1000": {
+          "totalFees": 82.39,
+          "effectiveFeePct": 8.24,
+          "netKeep": 917.61,
+          "reversePriceToNetAmount": 1089.74
+        }
+      }
+    },
+    {
+      "id": "tcgplayer",
+      "name": "TCGplayer",
+      "category": "resale",
+      "categoryLabel": "Resale & Live Commerce",
+      "headlineRate": "10.75% ($75 cap) + 2.5% + $0.30",
+      "formulaSummary": "Marketplace Fee = min($75, Commission% × Item+Shipping) + 2.5% × Buyer Total + $0.30.",
+      "calculatorUrl": "https://026114.xyz/calculators/tcgplayer-fee-calculator/",
+      "officialSourceLabel": "TCGplayer Seller Fee Structure",
+      "officialSourceUrl": "https://help.tcgplayer.com/hc/en-us/articles/201357836-Fees",
+      "verifiedDate": "November 2026",
+      "watchOutFor": "On cheap $1–$2 singles, a $0.30 fixed payment fee + $0.73 stamp + top-loader leaves almost zero profit unless buyers order multiple cards.",
+      "benchmarksUsd": {
+        "25": {
+          "totalFees": 3.62,
+          "effectiveFeePct": 14.48,
+          "netKeep": 21.38,
+          "reversePriceToNetAmount": 29.16
+        },
+        "50": {
+          "totalFees": 6.93,
+          "effectiveFeePct": 13.86,
+          "netKeep": 43.07,
+          "reversePriceToNetAmount": 57.98
+        },
+        "100": {
+          "totalFees": 13.55,
+          "effectiveFeePct": 13.55,
+          "netKeep": 86.45,
+          "reversePriceToNetAmount": 115.62
+        },
+        "250": {
+          "totalFees": 33.43,
+          "effectiveFeePct": 13.37,
+          "netKeep": 216.57,
+          "reversePriceToNetAmount": 288.53
+        },
+        "500": {
+          "totalFees": 66.55,
+          "effectiveFeePct": 13.31,
+          "netKeep": 433.45,
+          "reversePriceToNetAmount": 576.72
+        },
+        "1000": {
+          "totalFees": 100.3,
+          "effectiveFeePct": 10.03,
+          "netKeep": 899.7,
+          "reversePriceToNetAmount": 1102.87
+        }
+      }
+    },
+    {
+      "id": "print-on-demand",
+      "name": "Print-on-Demand (Printify / Printful)",
+      "category": "ecommerce",
+      "categoryLabel": "E-commerce Marketplaces",
+      "headlineRate": "Channel Fee + POD Production + Shipping",
+      "formulaSummary": "POD Net Profit = (Retail Price + Buyer Shipping) − Channel Fees − Ad Spend − (Production Cost × 0.80 if Premium) − POD Shipping.",
+      "calculatorUrl": "https://026114.xyz/calculators/print-on-demand-profit-calculator/",
+      "officialSourceLabel": "Printify & Printful Pricing Overview",
+      "officialSourceUrl": "https://printify.com/pricing/",
+      "verifiedDate": "November 2026",
+      "watchOutFor": "Printify Premium ($29/mo) saves ~20% on base print cost and usually pays for itself around 12–15 shirts per month.",
+      "benchmarksUsd": {
+        "25": {
+          "totalFees": 5.33,
+          "effectiveFeePct": 21.32,
+          "netKeep": 19.67,
+          "reversePriceToNetAmount": 31.61
+        },
+        "50": {
+          "totalFees": 10.2,
+          "effectiveFeePct": 20.4,
+          "netKeep": 39.8,
+          "reversePriceToNetAmount": 62.67
+        },
+        "100": {
+          "totalFees": 19.95,
+          "effectiveFeePct": 19.95,
+          "netKeep": 80.05,
+          "reversePriceToNetAmount": 124.78
+        },
+        "250": {
+          "totalFees": 49.2,
+          "effectiveFeePct": 19.68,
+          "netKeep": 200.8,
+          "reversePriceToNetAmount": 311.11
+        },
+        "500": {
+          "totalFees": 97.95,
+          "effectiveFeePct": 19.59,
+          "netKeep": 402.05,
+          "reversePriceToNetAmount": 621.68
+        },
+        "1000": {
+          "totalFees": 195.45,
+          "effectiveFeePct": 19.54,
+          "netKeep": 804.55,
+          "reversePriceToNetAmount": 1242.79
+        }
+      }
+    },
+    {
+      "id": "facebook-marketplace",
+      "name": "Facebook Marketplace",
+      "category": "resale",
+      "categoryLabel": "Resale & Live Commerce",
+      "headlineRate": "10% shipped ($0.80 min) / 0% local",
+      "formulaSummary": "Facebook Marketplace Shipped Fee = max($0.80, 10% × Buyer Total) | Local Pickup = $0.00.",
+      "calculatorUrl": "https://026114.xyz/calculators/facebook-marketplace-fee-calculator/",
+      "officialSourceLabel": "Facebook Marketplace Selling Fees",
+      "officialSourceUrl": "https://www.facebook.com/help/2522439224692441",
+      "verifiedDate": "November 2026",
+      "watchOutFor": "The $0.80 minimum fee means shipped orders under $8 pay more than 10% effectively.",
+      "benchmarksUsd": {
+        "25": {
+          "totalFees": 2.5,
+          "effectiveFeePct": 10,
+          "netKeep": 22.5,
+          "reversePriceToNetAmount": 27.78
+        },
+        "50": {
+          "totalFees": 5,
+          "effectiveFeePct": 10,
+          "netKeep": 45,
+          "reversePriceToNetAmount": 55.56
+        },
+        "100": {
+          "totalFees": 10,
+          "effectiveFeePct": 10,
+          "netKeep": 90,
+          "reversePriceToNetAmount": 111.11
+        },
+        "250": {
+          "totalFees": 25,
+          "effectiveFeePct": 10,
+          "netKeep": 225,
+          "reversePriceToNetAmount": 277.78
+        },
+        "500": {
+          "totalFees": 50,
+          "effectiveFeePct": 10,
+          "netKeep": 450,
+          "reversePriceToNetAmount": 555.56
+        },
+        "1000": {
+          "totalFees": 100,
+          "effectiveFeePct": 10,
+          "netKeep": 900,
+          "reversePriceToNetAmount": 1111.11
+        }
+      }
+    },
+    {
+      "id": "venmo-business",
+      "name": "Venmo Business",
+      "category": "payments",
+      "categoryLabel": "Payment Processors & MoR",
+      "headlineRate": "1.9% + $0.10 (App/QR) / 2.29% + $0.10 (Tap)",
+      "formulaSummary": "Venmo Business Fee = (1.9% or 2.29%) × Amount + $0.10 (+ optional 1.75% Instant Transfer, clamped $0.25–$25).",
+      "calculatorUrl": "https://026114.xyz/calculators/venmo-business-fee-calculator/",
+      "officialSourceLabel": "Venmo Business Profile Fees",
+      "officialSourceUrl": "https://venmo.com/business/profiles/",
+      "verifiedDate": "November 2026",
+      "watchOutFor": "Using Instant Transfer (1.75%, up to $25) nearly doubles your real fee — stick to free 1–3 day bank transfers.",
+      "benchmarksUsd": {
+        "25": {
+          "totalFees": 0.58,
+          "effectiveFeePct": 2.32,
+          "netKeep": 24.42,
+          "reversePriceToNetAmount": 25.59
+        },
+        "50": {
+          "totalFees": 1.05,
+          "effectiveFeePct": 2.1,
+          "netKeep": 48.95,
+          "reversePriceToNetAmount": 51.07
+        },
+        "100": {
+          "totalFees": 2,
+          "effectiveFeePct": 2,
+          "netKeep": 98,
+          "reversePriceToNetAmount": 102.04
+        },
+        "250": {
+          "totalFees": 4.85,
+          "effectiveFeePct": 1.94,
+          "netKeep": 245.15,
+          "reversePriceToNetAmount": 254.94
+        },
+        "500": {
+          "totalFees": 9.6,
+          "effectiveFeePct": 1.92,
+          "netKeep": 490.4,
+          "reversePriceToNetAmount": 509.79
+        },
+        "1000": {
+          "totalFees": 19.1,
+          "effectiveFeePct": 1.91,
+          "netKeep": 980.9,
+          "reversePriceToNetAmount": 1019.47
+        }
+      }
+    },
+    {
+      "id": "airbnb-host",
+      "name": "Airbnb Host",
+      "category": "freelance-creator",
+      "categoryLabel": "Freelance & Creator Economy",
+      "headlineRate": "15.5% Host-Only (or 3% Legacy Split)",
+      "formulaSummary": "Airbnb Host Payout = Booking Subtotal − (15.5% Host-Only Fee) − Co-Host % − Cleaning/Turnover Costs. Multiply old split-fee rates by 1.1834 to keep identical net payout.",
+      "calculatorUrl": "https://026114.xyz/calculators/airbnb-host-fee-calculator/",
+      "officialSourceLabel": "Airbnb Service Fees (Host-Only 15.5%)",
+      "officialSourceUrl": "https://www.airbnb.com/help/article/1857",
+      "verifiedDate": "November 2026",
+      "watchOutFor": "Airbnb deducts 15.5% from your cleaning fee and pet fee too — gross those up or you subsidize your cleaner out of pocket.",
+      "benchmarksUsd": {
+        "25": {
+          "totalFees": 3.88,
+          "effectiveFeePct": 15.52,
+          "netKeep": 21.12,
+          "reversePriceToNetAmount": 29.58
+        },
+        "50": {
+          "totalFees": 7.75,
+          "effectiveFeePct": 15.5,
+          "netKeep": 42.25,
+          "reversePriceToNetAmount": 59.17
+        },
+        "100": {
+          "totalFees": 15.5,
+          "effectiveFeePct": 15.5,
+          "netKeep": 84.5,
+          "reversePriceToNetAmount": 118.34
+        },
+        "250": {
+          "totalFees": 38.75,
+          "effectiveFeePct": 15.5,
+          "netKeep": 211.25,
+          "reversePriceToNetAmount": 295.86
+        },
+        "500": {
+          "totalFees": 77.5,
+          "effectiveFeePct": 15.5,
+          "netKeep": 422.5,
+          "reversePriceToNetAmount": 591.72
+        },
+        "1000": {
+          "totalFees": 155,
+          "effectiveFeePct": 15.5,
+          "netKeep": 845,
+          "reversePriceToNetAmount": 1183.43
+        }
+      }
+    },
+    {
+      "id": "turo-host",
+      "name": "Turo Host",
+      "category": "freelance-creator",
+      "categoryLabel": "Freelance & Creator Economy",
+      "headlineRate": "70 / 80 / 90 Earnings Plans (10%–30% cut)",
+      "formulaSummary": "Turo Host Payout = Trip Price × (90%, 80%, or 70%) − Car Wash / Depreciation / Maintenance Costs.",
+      "calculatorUrl": "https://026114.xyz/calculators/turo-host-calculator/",
+      "officialSourceLabel": "Turo Host Protection Plans (60–90 Plans)",
+      "officialSourceUrl": "https://help.turo.com/en_us/host-protection-plans-us-r12r6NeE9",
+      "verifiedDate": "November 2026",
+      "watchOutFor": "Model depreciation, tires, oil changes, and uninsured downtime — not just Turo’s 10%–40% trip split.",
+      "benchmarksUsd": {
+        "25": {
+          "totalFees": 5,
+          "effectiveFeePct": 20,
+          "netKeep": 20,
+          "reversePriceToNetAmount": 31.25
+        },
+        "50": {
+          "totalFees": 10,
+          "effectiveFeePct": 20,
+          "netKeep": 40,
+          "reversePriceToNetAmount": 62.5
+        },
+        "100": {
+          "totalFees": 20,
+          "effectiveFeePct": 20,
+          "netKeep": 80,
+          "reversePriceToNetAmount": 125
+        },
+        "250": {
+          "totalFees": 50,
+          "effectiveFeePct": 20,
+          "netKeep": 200,
+          "reversePriceToNetAmount": 312.5
+        },
+        "500": {
+          "totalFees": 100,
+          "effectiveFeePct": 20,
+          "netKeep": 400,
+          "reversePriceToNetAmount": 625
+        },
+        "1000": {
+          "totalFees": 200,
+          "effectiveFeePct": 20,
+          "netKeep": 800,
+          "reversePriceToNetAmount": 1250
+        }
+      }
+    },
+    {
+      "id": "stubhub",
+      "name": "StubHub",
+      "category": "resale",
+      "categoryLabel": "Resale & Live Commerce",
+      "headlineRate": "~10% seller fee (adjustable 8%–15%)",
+      "formulaSummary": "StubHub Payout = List Price × (1 − Seller Fee %). To break even on $200 ticket cost at 10% fee, list at $200 ÷ 0.90 = $222.23.",
+      "calculatorUrl": "https://026114.xyz/calculators/stubhub-fee-calculator/",
+      "officialSourceLabel": "StubHub Seller Fee Policy",
+      "officialSourceUrl": "https://support.stubhub.com/articles/61000276305-stubhub-fees",
+      "verifiedDate": "November 2026",
+      "watchOutFor": "If you fail to transfer tickets on time or double-sell a seat, StubHub can charge up to 100% of the order value as a replacement penalty.",
+      "benchmarksUsd": {
+        "25": {
+          "totalFees": 2.5,
+          "effectiveFeePct": 10,
+          "netKeep": 22.5,
+          "reversePriceToNetAmount": 27.78
+        },
+        "50": {
+          "totalFees": 5,
+          "effectiveFeePct": 10,
+          "netKeep": 45,
+          "reversePriceToNetAmount": 55.56
+        },
+        "100": {
+          "totalFees": 10,
+          "effectiveFeePct": 10,
+          "netKeep": 90,
+          "reversePriceToNetAmount": 111.11
+        },
+        "250": {
+          "totalFees": 25,
+          "effectiveFeePct": 10,
+          "netKeep": 225,
+          "reversePriceToNetAmount": 277.78
+        },
+        "500": {
+          "totalFees": 50,
+          "effectiveFeePct": 10,
+          "netKeep": 450,
+          "reversePriceToNetAmount": 555.56
+        },
+        "1000": {
+          "totalFees": 100,
+          "effectiveFeePct": 10,
+          "netKeep": 900,
+          "reversePriceToNetAmount": 1111.11
+        }
+      }
+    },
+    {
+      "id": "buy-me-a-coffee",
+      "name": "Buy Me a Coffee",
+      "category": "freelance-creator",
+      "categoryLabel": "Freelance & Creator Economy",
+      "headlineRate": "5% platform + 2.9% + $0.30",
+      "formulaSummary": "Total Buy Me a Coffee Fee = 5% Platform + 2.9% Stripe + $0.30 = 7.9% + $0.30 domestic.",
+      "calculatorUrl": "https://026114.xyz/calculators/buy-me-a-coffee-fee-calculator/",
+      "officialSourceLabel": "Buy Me a Coffee Pricing",
+      "officialSourceUrl": "https://www.buymeacoffee.com/pricing",
+      "verifiedDate": "November 2026",
+      "watchOutFor": "A single $5 coffee still loses ~$0.70 (14% effective) because of Stripe’s $0.30 fixed fee — defaulting to 3 coffees ($15) improves your keep rate right away.",
+      "benchmarksUsd": {
+        "25": {
+          "totalFees": 2.28,
+          "effectiveFeePct": 9.12,
+          "netKeep": 22.72,
+          "reversePriceToNetAmount": 27.47
+        },
+        "50": {
+          "totalFees": 4.25,
+          "effectiveFeePct": 8.5,
+          "netKeep": 45.75,
+          "reversePriceToNetAmount": 54.61
+        },
+        "100": {
+          "totalFees": 8.2,
+          "effectiveFeePct": 8.2,
+          "netKeep": 91.8,
+          "reversePriceToNetAmount": 108.91
+        },
+        "250": {
+          "totalFees": 20.05,
+          "effectiveFeePct": 8.02,
+          "netKeep": 229.95,
+          "reversePriceToNetAmount": 271.77
+        },
+        "500": {
+          "totalFees": 39.8,
+          "effectiveFeePct": 7.96,
+          "netKeep": 460.2,
+          "reversePriceToNetAmount": 543.21
+        },
+        "1000": {
+          "totalFees": 79.3,
+          "effectiveFeePct": 7.93,
+          "netKeep": 920.7,
+          "reversePriceToNetAmount": 1086.11
+        }
+      }
+    }
+  ]
+}
